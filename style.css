@@ -43,3 +43,9 @@ a:focus-visible,button:focus-visible{outline:3px solid #1f2937;outline-offset:3p
 @media (max-width:760px){.about-grid{grid-template-columns:1fr}.cards img{height:220px}}
 
 .logo-stack{mix-blend-mode:multiply}
+
+.card-ask{display:flex;align-items:center;background:var(--alt)!important}
+.card-ask .card-text{padding:24px}
+.btn-small{padding:10px 20px;font-size:.95rem}
+.book-center{text-align:center}
+.book-center iframe{display:block;margin:0 auto}
